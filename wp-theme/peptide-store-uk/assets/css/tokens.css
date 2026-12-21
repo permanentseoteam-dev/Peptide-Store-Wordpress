@@ -1,0 +1,102 @@
+﻿/* Design tokens. Load fonts in each page <head>:
+   https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap */
+:root {
+  /* Colours */
+  --cobalt: #0047AB;
+  --navy: #1A2C5B;
+  --sky: #AFDBF5;
+  --white: #FFFFFF;
+  --light-blue: #F2F8FD;
+  --light-blue-2: #EAF4FC;
+  --border: #E4ECF5;
+  --muted: #4A5A80;
+
+  /* Fonts */
+  --font-heading: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-body: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Type scale */
+  --fs-display: 64px;
+  --fs-h1: 52px;
+  --fs-h2: 40px;
+  --fs-h3: 22px;
+  --fs-lead: 19px;
+  --fs-body: 16px;
+  --fs-small: 14px;
+  --fs-mono: 13px;
+
+  /* Radius */
+  --radius-button: 8px;
+  --radius-card: 16px;
+  --radius-small: 14px;
+  --radius-input: 6px;
+  --radius-panel: 20px;
+  --radius-tag: 4px;
+
+  /* Shadows */
+  --shadow-soft: 0 8px 24px rgb(26 44 91 / .08);
+  --shadow-hover: 0 12px 28px rgb(26 44 91 / .12);
+  --shadow-deep: 0 24px 60px rgb(0 0 0 / .3);
+  --shadow-art: 0 32px 80px rgb(0 0 0 / .4);
+
+  /* Layout */
+  --container-max: 1180px;
+  --side-pad: 32px;
+  --section-pad: 96px;
+  --heading-gap: 36px;
+  --card-gap: 24px;
+  --tap-min: 44px;
+
+  /* Motion */
+  --ease: cubic-bezier(.4, 0, .2, 1);
+  --dur-fast: 150ms;
+  --dur: 200ms;
+  --dur-panel: 250ms;
+  --dur-panel-out: 200ms;
+  --dur-enter: 600ms;
+  --dur-tick: 1500ms; /* "Added" state hold, used by JS only */
+  --dur-fade: 150ms; /* reduced-motion fade; kept non-zero on purpose */
+  --ease-out: cubic-bezier(.23, 1, .32, 1);
+  --ease-drawer: cubic-bezier(.32, .72, 0, 1);
+
+  /* Header and footer */
+  --header-h: 76px;
+  --header-pad: var(--side-pad);
+  --z-header: 100;
+  --z-overlay: 200;
+  --z-panel: 210;
+  --footer-text: #C9D6EA;
+  --footer-line: #2E4170;
+  --overlay: rgba(26, 44, 91, 0.4);
+  --overlay-gate: rgba(26, 44, 91, 0.6);
+  --z-gate: 300;
+}
+
+@media (min-width: 1280px) {
+  :root { --header-pad: 48px; }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --side-pad: 20px;
+    --section-pad: 60px;
+    --heading-gap: 32px;
+    --fs-display: 40px;
+    --fs-h1: 36px;
+    --fs-h2: 30px;
+    --fs-h3: 20px;
+    --fs-lead: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-panel: 0ms;
+    --dur-panel-out: 0ms;
+    --dur-enter: 0ms;
+    /* --dur-tick stays 1500ms: a hold time, not motion */
+  }
+}

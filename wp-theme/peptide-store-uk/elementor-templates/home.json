@@ -1,0 +1,444 @@
+{
+  "version": "0.4",
+  "title": "Home",
+  "type": "page",
+  "content": [
+    {
+      "id": "1a2b3cf",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "1a2b3d0",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "1a2b3c1",
+              "elType": "widget",
+              "widgetType": "psuk-hero",
+              "settings": {
+                "heading": "Research peptides, lab tested.",
+                "tag": "h1",
+                "text": "A lab report with every vial.",
+                "button_text": "Shop peptides →",
+                "button_url": {
+                  "url": "",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "image_source": "best_seller",
+                "float": "yes"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a2b3d1",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "1a2b3d2",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "1a2b3c2",
+              "elType": "widget",
+              "widgetType": "psuk-product-grid",
+              "settings": {
+                "heading": "Best sellers",
+                "tag": "h2",
+                "link_text": "View all →",
+                "link_url": {
+                  "url": "",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "source": "best_sellers",
+                "count": 4,
+                "columns": "4",
+                "fill": "yes",
+                "tight": ""
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a2b3d3",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "1a2b3d4",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "1a2b3c6",
+              "elType": "widget",
+              "widgetType": "psuk-category-cards",
+              "settings": {
+                "heading": "Shop by category",
+                "tag": "h2",
+                "items": [
+                  {
+                    "_id": "1a2b3c3",
+                    "name": "Single peptides",
+                    "link_text": "Browse →",
+                    "url": {
+                      "url": "/product-category/single-peptides/",
+                      "is_external": "",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "variant": "single"
+                  },
+                  {
+                    "_id": "1a2b3c4",
+                    "name": "Peptide blends",
+                    "link_text": "Browse →",
+                    "url": {
+                      "url": "/product-category/peptide-blends/",
+                      "is_external": "",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "variant": "blend"
+                  },
+                  {
+                    "_id": "1a2b3c5",
+                    "name": "Lab supplies",
+                    "link_text": "Browse →",
+                    "url": {
+                      "url": "/product-category/lab-supplies/",
+                      "is_external": "",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "variant": "supplies"
+                  }
+                ]
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a2b3d5",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "1a2b3d6",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "1a2b3c7",
+              "elType": "widget",
+              "widgetType": "psuk-quality-band",
+              "settings": {
+                "heading": "Tested before it ships.",
+                "tag": "h2",
+                "text": "Find your lab report using the batch number on your vial.",
+                "link_text": "View lab reports",
+                "link_url": {
+                  "url": "",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "field_label": "Batch number",
+                "button_text": "Find report",
+                "miss_text": "No report found for that batch.",
+                "show_report": "yes",
+                "report_title": "Lab report",
+                "report_source": "best_seller"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a2b3d7",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "1a2b3d8",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "1a2b3c8",
+              "elType": "widget",
+              "widgetType": "psuk-guide-list",
+              "settings": {
+                "heading": "Guides",
+                "tag": "h2",
+                "link_text": "All guides →",
+                "link_url": {
+                  "url": "/guides/",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "source": "latest",
+                "count": 5
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a2b3d9",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "1a2b3da",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "1a2b3ce",
+              "elType": "widget",
+              "widgetType": "psuk-accordion",
+              "settings": {
+                "heading": "FAQs",
+                "tag": "h2",
+                "variant": "faq",
+                "first_open": "",
+                "items": [
+                  {
+                    "_id": "1a2b3c9",
+                    "question": "Are these for human use?",
+                    "answer": "<p>No. Research use only.</p>"
+                  },
+                  {
+                    "_id": "1a2b3ca",
+                    "question": "Where is my lab report?",
+                    "answer": "<p>On the product page.</p>"
+                  },
+                  {
+                    "_id": "1a2b3cb",
+                    "question": "What does purity mean?",
+                    "answer": "<p>The share of the vial that is the target peptide, measured by HPLC.</p>"
+                  },
+                  {
+                    "_id": "1a2b3cc",
+                    "question": "How should I store peptides?",
+                    "answer": "<p>Cold, dry and away from light. See our storage guide.</p>"
+                  },
+                  {
+                    "_id": "1a2b3cd",
+                    "question": "Do I need to be 18 or over?",
+                    "answer": "<p>Yes. All orders are for adults aged 18+.</p>"
+                  }
+                ]
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": []
+}

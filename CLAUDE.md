@@ -1,0 +1,18 @@
+# Peptide Store UK prototype: rules
+- Plain HTML, CSS, vanilla JS. No frameworks. Works by opening files with a simple local server.
+- REAL DATA ONLY: all product data comes from prototype/data/products.js. Never invent products, names, prices, photos, sizes, ratings, reviews or stats. Never use lorem ipsum, "Product name", "£XX.XX", "Sample" or "Coming soon".
+- Exception (owner request): prototype/data/demo-products.js holds DEMO products for previewing the prototype. It only loads when prototype/data/products.js is empty. Never mix demo data into prototype/data/products.js. Delete the file and its script tags before launch.
+- If a section needs more products than exist, render an empty slot: a plain #F2F8FD card of the same size with no text, image or button.
+- If a product has no photo, show a plain #F2F8FD image area. If it has no description, leave that area empty.
+- Design: minimal, light, professional, like a senior UI/UX designer built it. Short text only.
+- Never add eyebrow labels above headings, breadcrumbs, read times, product counts, icon boxes, pill buttons, emoji, gradients, glow or glass effects.
+- Colours: cobalt #0047AB (buttons, links), navy #1A2C5B (text, dark sections, footer), sky #AFDBF5 (accents), white #FFFFFF (background), light blue #F2F8FD and #EAF4FC (soft sections), border #E4ECF5, muted text #4A5A80.
+- Fonts (Google Fonts): Schibsted Grotesk for headings, Instrument Sans for body, IBM Plex Mono for lab numbers only.
+- Radius: buttons 8px, cards 14-16px, inputs 6px.
+- Spacing: content max width 1180px centred, 32px side padding (20px mobile). Sections 88-104px top and bottom on desktop, 56-64px on mobile. 32-40px between a heading and its content. 24px card gaps.
+- Motion: animate only transform and opacity. Hover 150-200ms, cubic-bezier(.4,0,.2,1). Respect prefers-reduced-motion.
+- Accessibility: real buttons and links, labels on inputs, aria-label on icon-only buttons, 44px tap targets, 4.5:1 text contrast.
+- Responsive at 1440, 768 and 390px wide.
+- Research use only compliance: no health claims, no dosing, no human-use benefits anywhere.
+- Design tokens live in prototype/css/tokens.css. Use the variables; never hard-code colours, fonts, radii or timings elsewhere.
+- Layout: prototype/ is the static site (deploy to Vercel from inside prototype/). wp-theme/peptide-store-uk/ is the WordPress theme (see wp-theme/ARCHITECTURE.md). dist/ holds the built theme zip.

@@ -1,0 +1,41 @@
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Uses the individual `translate` property so it composes with any transform on the element. */
+@keyframes fade-up {
+  from { opacity: 0; translate: 0 var(--rise, 18px); }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes tick-in {
+  from { opacity: 0; transform: scale(.85); }
+}
+
+.float { animation: float-y 6s ease-in-out infinite; }
+
+.fade-up {
+  animation: fade-up 700ms var(--ease) backwards;
+  animation-delay: var(--delay, 0ms);
+}
+
+/* Scroll reveal: JS adds .reveal, then .is-in when in view */
+.reveal { --rise: 12px; opacity: 0; }
+.reveal.is-in {
+  opacity: 1;
+  animation: fade-up var(--dur-enter) var(--ease-out) var(--delay, 0ms) backwards;
+}
+
+.is-added svg { animation: tick-in var(--dur) var(--ease-out); }
+
+@media (prefers-reduced-motion: reduce) {
+  .float { animation: none; }
+  .fade-up { animation: none; opacity: 1; translate: none; }
+  .reveal, .reveal.is-in { animation: none; opacity: 1; translate: none; }
+  .is-added svg { animation: none; }
+}
+
+@media print {
+  .reveal { opacity: 1 !important; animation: none !important; }
+}

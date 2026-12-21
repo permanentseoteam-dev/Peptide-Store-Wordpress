@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guides | Peptide Store UK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <main id="main">
+    <section class="blog">
+      <div class="container">
+        <h1 class="blog__title">Guides</h1>
+        <p class="blog__intro">Clear, practical notes on lab reports, storage and handling.</p>
+        <div class="shop__cats blog__topics" role="group" aria-label="Filter guides by topic" data-blog-topics></div>
+        <div data-blog-list></div>
+      </div>
+    </section>
+
+    <section class="home-section home-section--tight-top">
+      <div class="container">
+        <div class="home-head">
+          <h2>From the shop</h2>
+          <a href="shop.html">View all →</a>
+        </div>
+        <div class="home-grid-4" data-best-sellers></div>
+      </div>
+    </section>
+
+    <section class="home-section blog-terms" data-lab-terms>
+      <div class="container">
+        <div class="home-head"><h2>Lab terms</h2></div>
+        <div class="accordion-list" data-lab-terms-list></div>
+      </div>
+    </section>
+  </main>
+  <script src="data/products.js" defer></script>
+  <script src="data/demo-products.js" defer></script>
+  <script src="data/articles.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/articles.js" defer></script>
+</body>
+</html>

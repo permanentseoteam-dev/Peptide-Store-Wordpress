@@ -1,0 +1,26 @@
+/* Elementor glue only. Widget markup is styled by components.css and sections.css. */
+[class*="elementor-widget-psuk-"] {
+	--widgets-spacing: 0;
+	margin-block-end: 0;
+}
+
+.elementor-widget-container > section,
+[class*="elementor-widget-psuk-"] > .elementor-widget-container {
+	margin: 0;
+}
+
+.home-grid-4.psuk-cols-2 {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (min-width: 769px) {
+	.home-grid-4.psuk-cols-3 {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 768px) {
+	.home-grid-4.psuk-cols-3 {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}

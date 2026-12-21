@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research peptides | Peptide Store UK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <main id="main">
+    <div class="container shop">
+      <h1 class="shop__title">Research peptides</h1>
+      <div class="shop__cats" role="group" aria-label="Category">
+        <button type="button" class="shop__cat" data-cat="all" aria-pressed="true">All</button>
+        <button type="button" class="shop__cat" data-cat="single" aria-pressed="false">Single</button>
+        <button type="button" class="shop__cat" data-cat="blend" aria-pressed="false">Blends</button>
+        <button type="button" class="shop__cat" data-cat="supplies" aria-pressed="false">Lab supplies</button>
+      </div>
+      <div class="shop__layout">
+        <aside class="filters" id="filters" aria-label="Filters">
+          <h2 class="filters__title">Filter</h2>
+          <div id="filter-groups"></div>
+        </aside>
+        <div class="shop__content">
+          <div class="shop__sort">
+            <label for="sort">Sort</label>
+            <select id="sort" class="shop__select">
+              <option value="best">Best sellers</option>
+              <option value="price-asc">Price low to high</option>
+              <option value="price-desc">Price high to low</option>
+              <option value="new">Newest</option>
+            </select>
+          </div>
+          <div class="shop__grid" id="shop-grid"></div>
+          <div class="shop__empty" id="shop-empty" hidden>
+            <p>No products match these filters.</p>
+            <button type="button" class="btn btn--primary" id="clear-filters">Clear filters</button>
+          </div>
+          <div class="shop__more" id="shop-more" hidden>
+            <button type="button" class="btn btn--primary" id="show-more">Show more</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="data/products.js" defer></script>
+  <script src="data/demo-products.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/shop.js" defer></script>
+</body>
+</html>

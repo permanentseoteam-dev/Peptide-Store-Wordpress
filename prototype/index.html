@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peptide Store UK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <main id="main">
+    <section class="home-hero">
+      <div class="container home-hero__grid">
+        <div class="home-hero__text">
+          <h1 class="fade-up">Research peptides, lab tested.</h1>
+          <p class="fade-up" style="--delay: 120ms">A lab report with every vial.</p>
+          <a class="btn btn--primary fade-up" style="--delay: 240ms" href="shop.html">Shop peptides →</a>
+        </div>
+        <div class="home-hero__panel" data-hero-panel></div>
+      </div>
+    </section>
+
+    <section class="home-section">
+      <div class="container">
+        <div class="home-head">
+          <h2>Best sellers</h2>
+          <a href="shop.html">View all →</a>
+        </div>
+        <div class="home-grid-4" data-best-sellers></div>
+      </div>
+    </section>
+
+    <section class="home-section home-section--tight-top">
+      <div class="container">
+        <div class="home-head"><h2>Shop by category</h2></div>
+        <div class="cat-grid">
+          <a class="cat-card cat-card--single" href="shop.html?cat=single"><span class="cat-card__name">Single peptides</span><span>Browse →</span></a>
+          <a class="cat-card cat-card--blend" href="shop.html?cat=blend"><span class="cat-card__name">Peptide blends</span><span>Browse →</span></a>
+          <a class="cat-card cat-card--supplies" href="shop.html?cat=supplies"><span class="cat-card__name">Lab supplies</span><span>Browse →</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quality-band">
+      <div class="container quality-band__grid">
+        <div>
+          <h2>Tested before it ships.</h2>
+          <p>Find your lab report using the batch number on your vial.</p>
+          <a href="shop.html">View lab reports</a>
+          <form class="batch-lookup" data-batch-form novalidate>
+            <label for="batch">Batch number</label>
+            <div class="batch-lookup__row"><input id="batch" name="batch" autocomplete="off" spellcheck="false" required><button type="submit" class="btn btn--sky">Find report</button></div>
+            <p class="batch-lookup__msg" data-batch-msg role="status"></p>
+          </form>
+        </div>
+        <div class="report-card">
+          <h3>Lab report</h3>
+          <dl class="report-card__rows">
+            <div><dt>Product</dt><dd data-report="name"></dd></div>
+            <div><dt>Purity</dt><dd data-report="purity"></dd></div>
+            <div><dt>Batch</dt><dd data-report="batch"></dd></div>
+          </dl>
+          <svg class="report-card__chart" viewBox="0 0 400 90" preserveAspectRatio="none" fill="none" stroke="var(--cobalt)" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M0 80 H70 Q76 80 80 74 Q84 80 90 80 H150 L160 76 L166 80 H200 L208 8 L216 80 H250 Q256 80 260 70 Q264 80 270 80 H400" vector-effect="non-scaling-stroke"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section">
+      <div class="container">
+        <div class="home-head">
+          <h2>Guides</h2>
+          <a href="blog.html">All guides →</a>
+        </div>
+        <div class="guide-list">
+          <a class="guide-row" href="article.html?id=how-to-read-a-lab-report"><span>How to read a lab report</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a class="guide-row" href="article.html?id=how-to-store-peptides"><span>How to store peptides</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <!-- Draft guide titles, pending real copy -->
+          <a class="guide-row" href="article.html?id=what-peptide-purity-means"><span>What peptide purity means</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a class="guide-row" href="article.html?id=reading-hplc-and-mass-spec-results"><span>Reading HPLC and mass spec results</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a class="guide-row" href="article.html?id=lab-supplies-for-peptide-research"><span>Lab supplies for peptide research</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section home-section--faq">
+      <div class="container">
+        <div class="home-head"><h2>FAQs</h2></div>
+        <div class="accordion-list">
+          <details class="accordion"><summary class="accordion__summary"><span>Are these for human use?</span><span class="accordion__icon" aria-hidden="true"></span></summary><div class="accordion__content"><p>No. Research use only.</p></div></details>
+          <details class="accordion"><summary class="accordion__summary"><span>Where is my lab report?</span><span class="accordion__icon" aria-hidden="true"></span></summary><div class="accordion__content"><p>On the product page.</p></div></details>
+          <!-- Draft FAQs, pending real copy -->
+          <details class="accordion"><summary class="accordion__summary"><span>What does purity mean?</span><span class="accordion__icon" aria-hidden="true"></span></summary><div class="accordion__content"><p>The share of the vial that is the target peptide, measured by HPLC.</p></div></details>
+          <details class="accordion"><summary class="accordion__summary"><span>How should I store peptides?</span><span class="accordion__icon" aria-hidden="true"></span></summary><div class="accordion__content"><p>Cold, dry and away from light. See our storage guide.</p></div></details>
+          <details class="accordion"><summary class="accordion__summary"><span>Do I need to be 18 or over?</span><span class="accordion__icon" aria-hidden="true"></span></summary><div class="accordion__content"><p>Yes. All orders are for adults aged 18+.</p></div></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="data/products.js" defer></script>
+  <script src="data/demo-products.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>
